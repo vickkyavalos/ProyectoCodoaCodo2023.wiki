@@ -7,7 +7,7 @@
 
 # 22/06/2023 
 > * Corrección de errores y división de tareas (Front y Back)
-* Encuentro virtual en donde se habló que nos faltó, y que parte fue la que nos costó más.
+> * Encuentro virtual en donde se habló que nos faltó, y que parte fue la que nos costó más.
 
 # 30/06/2023
 > * Revisión de tareas pendientes.
